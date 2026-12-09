@@ -152,7 +152,7 @@ ANALYSIS_ARGS = (
     "--prior_bold_idx 0 1 3 5 7 8 9 10 11 15 17 18 19"
     "--prior_confound_idx 2 4 6 12 13 14 16"
 )
-FIXRABIES_ARGS = "-nipype {nipype}"
+FIXRABIES_ARGS = "-tr 1 -nipype {nipype}"
 
 DARK_STYLE = """
 QWidget {
